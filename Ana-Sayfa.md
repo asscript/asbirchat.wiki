@@ -1,4 +1,6 @@
-![A](http://www.birikimteknoloji.com/images/logo/looooo.png)
+<p align="center">
+   <img src="https://repository-images.githubusercontent.com/408538666/1d3e7722-4105-4402-9ab4-236063a19162" width="300" height="300">
+</p>
 
 ### **Akınsoft Wolvox 8 AsBirChat**
 
@@ -21,4 +23,4 @@ Paketi kurmak için "asspack" uzantılı dosyanın "Raw" linkini uygulama içeri
 
 ***
 
-![AsChat](https://repository-images.githubusercontent.com/408538666/1d3e7722-4105-4402-9ab4-236063a19162)
+![Birikim Bilgisayar](http://www.birikimteknoloji.com/images/logo/looooo.png)
